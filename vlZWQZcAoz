@@ -1,0 +1,13 @@
+import random
+
+list_of_choices = ["A", "B", "C", "D"]
+random_choice = random.choice(list_of_choices)
+
+if random_choice == "A":
+    print("You chose A.")
+elif random_choice == "B":
+    print("You chose B.")
+elif random_choice == "C":
+    print("You chose C.")
+else:
+    print("You chose D.")
